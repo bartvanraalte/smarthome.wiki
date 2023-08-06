@@ -24,6 +24,8 @@ Using Itho Wifi to monitor the unit: https://github.com/arjenhiemstra/ithowifi
 ## Quooker
 Want to be able to turn heating element of Quooker off when energy price it high. Should be possible, because the Quooker Powerswitch (https://www.quooker.nl/powerswitch-31-253-03-1.html) is also doing this. Need to figure out how that works.
 
+Or possible to control/monitor via another way?
+
 Links:
 * https://gathering.tweakers.net/forum/list_messages/2118534
 
