@@ -1,3 +1,5 @@
+
+***
 Welcome to the smarthome wiki!
 
 # HomeAssistant
@@ -5,8 +7,7 @@ HomeAssistant is the central controller of my smarthome.
 
 # Devices
 ## Heatpump: 
-* Viessmann Vitocal 222-A
-Based on https://github.com/esphome/esphome/pull/4453
+* Based on https://github.com/esphome/esphome/pull/4453
 
 ## Airco
 * Outdoor unit: Mitsubishi Electric MXZ-5F102
@@ -28,6 +29,17 @@ Or possible to control/monitor via another way?
 
 Links:
 * https://gathering.tweakers.net/forum/list_messages/2118534
+
+## Room temperature contol
+Uponor Smatrix Wave controller Pulse X-265
+
+The "Uponor Smatrix Interface Pulse com R-208" module connects the X-265 to the Uponor cloud and has a local API. This module costs more than 200,- euro's.
+
+We can also hook straight into the RS484/Modbus like bus with ESPHome.
+
+Links:
+* https://www.eevblog.com/forum/projects/figuring-out-an-rs485-protocol
+* https://stackoverflow.com/questions/70583624/serial-communication-with-uponor-smatrix-base-x-245
 
 ## Cat feeder
 Currently connected to Tuya cloud. Would like to replace with own software. Maybe it is possible to flash different firmware on the chip.
